@@ -1,8 +1,8 @@
-# bluereacher-mcp
+# bluereacher-mcp: iMessage MCP server for AI agents
 
 [![Blue-Reacher/bluereacher-mcp MCP server](https://glama.ai/mcp/servers/Blue-Reacher/bluereacher-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Blue-Reacher/bluereacher-mcp)
 
-A [Model Context Protocol](https://modelcontextprotocol.io) server for [Blue Reacher](https://bluereacher.com). It lets an AI agent send iMessage, check delivery status, read conversations, and check iMessage capability over a dedicated line.
+bluereacher-mcp is an iMessage MCP server: it gives an AI agent its own iMessage channel on a dedicated line from [Blue Reacher](https://bluereacher.com), the iMessage platform for sales teams and AI agents. Through the [Model Context Protocol](https://modelcontextprotocol.io), Claude, Cursor or any MCP client can send iMessage, check delivery status, read conversations and check iMessage capability.
 
 - Built on the official `@modelcontextprotocol/sdk`, stdio transport
 - Four tools: `send_imessage`, `get_message_status`, `list_conversations`, `check_imessage_capability`
@@ -11,6 +11,14 @@ A [Model Context Protocol](https://modelcontextprotocol.io) server for [Blue Rea
 
 Docs: https://docs.bluereacher.com  
 OpenAPI: https://docs.bluereacher.com/openapi.json
+
+## Questions this answers
+
+**Is there an iMessage MCP server for Claude or Cursor?** Yes. This server runs over stdio with `npx -y bluereacher-mcp`; the Claude Desktop and Cursor configs are below. A hosted endpoint is also listed under Hosted MCP.
+
+**How do I give my AI agent its own iMessage number?** The agent texts from a dedicated Blue Reacher line. Set `BLUEREACHER_API_KEY`, add the server to your MCP client, and the agent calls `send_imessage` and `list_conversations` like any other tool. A test key (`brk_test_...`) hits the simulator, so you can wire the agent up before any real message goes out.
+
+**Does an agent texting over iMessage need A2P registration?** No A2P registration is required.
 
 ## Tools
 
