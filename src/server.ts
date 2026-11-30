@@ -58,6 +58,7 @@ export function createServer(): McpServer {
     "send_imessage",
     {
       title: "Send iMessage",
+      annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: false, openWorldHint: true },
       description:
         "Send a text and/or media iMessage to an E.164 number over a Blue Reacher line. Paced (drip) by default; pass send_mode 'instant' to dispatch now.",
       inputSchema: {
@@ -94,6 +95,7 @@ export function createServer(): McpServer {
     "get_message_status",
     {
       title: "Get message status",
+      annotations: { readOnlyHint: true, openWorldHint: false },
       description: "Look up the delivery status of a queued or sent Blue Reacher message by its id.",
       inputSchema: {
         message_id: z.string().describe("The message id returned by send_imessage."),
@@ -111,6 +113,7 @@ export function createServer(): McpServer {
     "list_conversations",
     {
       title: "List conversation history",
+      annotations: { readOnlyHint: true, openWorldHint: false },
       description:
         "Read recent conversation history for a phone number or group chat over a Blue Reacher line.",
       inputSchema: {
@@ -137,6 +140,7 @@ export function createServer(): McpServer {
     "check_imessage_capability",
     {
       title: "Check iMessage capability",
+      annotations: { readOnlyHint: true, openWorldHint: true },
       description:
         "Check whether phone numbers can receive iMessage vs SMS. Accepts up to 100 numbers.",
       inputSchema: {
