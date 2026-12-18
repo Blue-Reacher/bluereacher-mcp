@@ -1,5 +1,7 @@
 # bluereacher-mcp: iMessage MCP server for AI agents
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-blue-reacher-bluereacher-mcp-351a9d92/badge.svg)](https://www.tensorblock.co/mcp/servers/github-blue-reacher-bluereacher-mcp-351a9d92)
+
 [![Blue-Reacher/bluereacher-mcp MCP server](https://glama.ai/mcp/servers/Blue-Reacher/bluereacher-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Blue-Reacher/bluereacher-mcp)
 
 bluereacher-mcp is an iMessage MCP server: it gives an AI agent its own iMessage channel on a dedicated line from [Blue Reacher](https://bluereacher.com), the iMessage platform for sales teams and AI agents. Through the [Model Context Protocol](https://modelcontextprotocol.io), Claude, Cursor or any MCP client can send iMessage, check delivery status, read conversations and check iMessage capability.
